@@ -1,0 +1,11 @@
+# gravações, transcrições e resumos ficam só no Mac do usuário
+20[0-9][0-9]-*/
+index.html
+*.mov
+*.wav
+*.bak
+*.log
+automatico
+__pycache__/
+*.app/
+.DS_Store

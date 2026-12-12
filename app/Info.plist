@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleIdentifier</key><string>local.gravador-reunioes</string>
+  <key>CFBundleName</key><string>Gravar Reunião</string>
+  <key>CFBundleExecutable</key><string>gravador</string>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>LSUIElement</key><true/>
+  <key>NSMicrophoneUsageDescription</key><string>Gravar a sua voz nas reuniões.</string>
+  <key>NSAudioCaptureUsageDescription</key><string>Gravar o áudio das reuniões que sai do computador.</string>
+</dict>
+</plist>
