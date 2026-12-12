@@ -24,6 +24,7 @@ MODELOS = Path(CFG.get("pasta_modelos") or "~/.cache/whisper.cpp").expanduser()
 MODELO_WHISPER = CFG.get("modelo_whisper") or "ggml-large-v3-turbo.bin"
 IDIOMA = CFG.get("idioma") or "auto"
 MODELO_RESUMO = CFG.get("modelo_resumo") or "qwen3.5:9b"
+IDIOMA_RESUMO = CFG.get("idioma_resumo") or "português do Brasil"  # idioma em que o resumo é escrito
 OLLAMA = (CFG.get("ollama_url") or "http://127.0.0.1:11434").rstrip("/")
 
 
@@ -39,7 +40,7 @@ SECOES = {
     "tarefas_dos_outros": "Tarefas dos outros",
     "perguntas_em_aberto": "Perguntas em aberto",
 }
-INSTRUCAO = """Você resume reuniões em português do Brasil, mesmo que a conversa seja em outro idioma.
+INSTRUCAO = f"""Você resume reuniões em {IDIOMA_RESUMO}, mesmo que a conversa seja em outro idioma.
 Na transcrição, "Eu" é o dono do resumo e "Outros" são as demais pessoas.
 Use somente o que foi dito. Não invente nomes, prazos ou tarefas. Se uma seção não tiver nada, devolva lista vazia.
 resumo: pontos principais, um por item. decisoes: o que ficou decidido.
